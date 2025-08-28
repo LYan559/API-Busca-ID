@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    background-color: rgb(31, 30, 30);
+    color: white;
+}
+
+header {
+    background-color: darkslategray;
+    height: 50px;
+    padding-top: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(255, 255, 255);
+}
+
+#erro {
+    color: red;
+}
+
+.titulo {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+input {
+    width: 450px;
+    height: 40px;
+    background-color: rgb(20, 20, 20);
+    border: 1.8px solid rgb(41, 40, 40);
+    border-radius: 12px;
+    padding-left: 20px;
+    color: aliceblue;
+}
+
+button {
+    width: 100px;
+    height: 39px;
+    background-color: rgba(49, 142, 230, 0.938);
+    color: white;
+    border: 1px solid rgba(0, 0, 0, 0.575);
+    border-radius: 10px;
+}
